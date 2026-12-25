@@ -22,7 +22,7 @@ jobs:
         run: npm install
 
       - name: Compilar Frontend y Electron
-        run: npm run build
+        run: npm run build && npm run build:electron
 
       - name: Empaquetar Instalador .exe para Windows
         run: npx electron-builder --win nsis portable
